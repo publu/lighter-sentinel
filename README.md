@@ -1,8 +1,8 @@
 # lighter-sentinel
 
-Browse Lighter perpetual markets, check positions, funding rates, and exchange stats. Claude Code skill + standalone CLI.
+Browse Lighter perpetual markets, check positions, funding rates, and exchange stats. Agent skill + standalone CLI.
 
-## Install as Claude Code Skill
+## Install as Agent Skill
 
 ```bash
 curl -sL https://raw.githubusercontent.com/publu/lighter-sentinel/master/lighter-sentinel.md >> ~/.claude/skills/lighter-sentinel.md
